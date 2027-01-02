@@ -49,6 +49,10 @@
         "typescript": "^5",
       },
     },
+    "packages/editor-core": {
+      "name": "@kinesis/editor-core",
+      "version": "1.0.0",
+    },
     "packages/eslint-config": {
       "name": "@workspace/eslint-config",
       "version": "0.0.0",
@@ -365,6 +369,8 @@
     "@keyv/serialize": ["@keyv/serialize@1.1.1", "", {}, "sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA=="],
 
     "@kinesis/backend": ["@kinesis/backend@workspace:apps/backend"],
+
+    "@kinesis/editor-core": ["@kinesis/editor-core@workspace:packages/editor-core"],
 
     "@modelcontextprotocol/core": ["@modelcontextprotocol/core@2.6.0", "", { "dependencies": { "zod": "^4.2.0" } }, "sha512-FQ6rdYfD52Nn+wQCUYi+QpHNvFfiBobEcWyUYsWCo4gbmwHoaDwaTTjRQccRW7d4MtfQgdG1JlNlkGh5OzR5bA=="],
 
