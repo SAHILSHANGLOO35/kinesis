@@ -1,0 +1,20 @@
+{
+  "0": "ui/package.json",
+  "1": "eslint-config/package.json",
+  "3": "compilerOptions",
+  "4": "types.ts",
+  "5": "backend/package.json",
+  "6": "package.json",
+  "7": "compilerOptions",
+  "8": "web/components.json",
+  "9": "ui/components.json",
+  "10": "tasks",
+  "11": "ui/tsconfig.json",
+  "12": "layout.tsx",
+  "13": "web/tsconfig.json",
+  "14": "editor-core/package.json",
+  "15": "scripts",
+  "16": "typescript-config/package.json",
+  "17": "tsconfig.json",
+  "18": "ui/postcss.config.mjs"
+}
